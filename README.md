@@ -1,31 +1,23 @@
-#  Hi, I'm Mahmoud Maher
+# Ahmed Mohamed Elboghdady
 
-An **Artificial Intelligence & Computer Vision Engineer**, currently studying at the Faculty of Artificial Intelligence with a specialization in the AI Department. I focus on developing smart systems using Deep Learning and advanced Computer Vision models.
+Artificial Intelligence student at Delta University, interested in machine learning, computer vision, and building practical AI systems.
 
----
+## Projects
 
-###  Tech Stack & Skills
+- **[AI Fall Detection & Alert System](https://github.com/Ahmed-Elboghdady/Fall-Detection-System)** — A computer vision project combining YOLOv8-Pose and a Vision Transformer (ViT) to detect fall events, with Firebase Realtime Database alerts.
+- **[Wave Watch Alert](https://github.com/Ahmed-Elboghdady/WaveWatch.alert)** — An Android and ESP32 project for motion and alert monitoring over Wi-Fi.
 
-####  Artificial Intelligence & Vision
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8-00A4E4?style=for-the-badge&logo=scikit-learn&logoColor=white)
+## Skills
 
-####  Core Computer Science
-![Computer Science](https://img.shields.io/badge/Computer_Science-0052CC?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-Principles-orange?style=for-the-badge)
-![Data Structures](https://img.shields.io/badge/Data_Structures-Data-green?style=for-the-badge)
+- **Languages:** Python, Kotlin
+- **AI & Computer Vision:** PyTorch, YOLOv8-Pose, OpenCV, machine learning
+- **Systems & Services:** Firebase, ESP32, Android
 
-####  Backend & Databases
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=ffca28)
+## Relevant Coursework
 
----
+Artificial Intelligence, Machine Learning, Data Mining, Database Management Systems, Computer Networks, Data Structures, Discrete Structures, Probability and Statistics
 
-###  Highlighted Project
-* **[Fall Detection System](https://github.com/mahmoud-maher-ai/Fall-Detection-System):** A real-time safety monitoring solution using YOLOv8-Pose and Vision Transformers (ViT) with instant Firebase notifications [cite: Source: Gemini Chat. Evidence: The user developed an AI-based Fall Detection system using YOLOv8 pose estimation and Vision Transformer models integrated with a Firebase Realtime Database. Date: 2026-06.].
+## Connect
 
----
-
-###  Connect with Me
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahmoud-maher-ai)
+- [LinkedIn](https://www.linkedin.com/in/ahmed-elboghdady-160ba4419/)
+- [GitHub](https://github.com/Ahmed-Elboghdady)
