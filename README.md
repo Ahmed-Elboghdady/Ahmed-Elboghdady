@@ -15,7 +15,7 @@ Artificial Intelligence student at Delta University, interested in machine learn
 
 ## Relevant Coursework
 
-Artificial Intelligence, Machine Learning, Data Mining, Database Management Systems, Computer Networks, Data Structures, Discrete Structures, Probability and Statistics
+Artificial Intelligence, Machine Learning and Pattern Recognition, Data Mining and Exploration, Database Management Systems, Computer Networks, Structural Programming, Discrete Structures, Probability and Statistics
 
 ## Connect
 
